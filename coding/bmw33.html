@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BMW 3 Series - Models & Specifications</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #1a1a1a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .car-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 300px;
+      margin: 15px;
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+
+    .car-card:hover {
+      transform: scale(1.03);
+    }
+
+    .car-image img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .car-details {
+      padding: 15px;
+    }
+
+    .car-details h2 {
+      margin: 0 0 10px;
+      color: #333;
+    }
+
+    .car-details ul {
+      list-style: none;
+      padding: 0;
+      color: #666;
+    }
+
+    .car-details ul li {
+      margin-bottom: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #1a1a1a;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>BMW 3 Series - All Models</h1>
+    <p>Explore car models with specifications</p>
+  </header>
+
+  <div class="container">
+
+    <!-- BMW 320d -->
+    <div class="car-card">
+      <div class="car-image">
+        <img src="bmw-320d.jpeg" alt="BMW 320d">
+      </div>
+      <div class="car-details">
+        <h2>BMW 320d</h2>
+        <ul>
+          <li>Engine: 2.0L Diesel</li>
+          <li>Power: 190 HP</li>
+          <li>Transmission: 8-speed automatic</li>
+          <li>Top Speed: 235 km/h</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- BMW 330i -->
+    <div class="car-card">
+      <div class="car-image">
+        <img src="bmw-330i.jpg" alt="BMW 330i">
+      </div>
+      <div class="car-details">
+        <h2>BMW 330i</h2>
+        <ul>
+          <li>Engine: 2.0L Petrol</li>
+          <li>Power: 258 HP</li>
+          <li>Transmission: 8-speed Steptronic</li>
+          <li>Top Speed: 250 km/h</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- BMW M340i -->
+    <div class="car-card">
+      <div class="car-image">
+        <img src="bmw-m340i.jpg" alt="BMW M340i">
+      </div>
+      <div class="car-details">
+        <h2>BMW M340i xDrive</h2>
+        <ul>
+          <li>Engine: 3.0L Turbo Inline-6</li>
+          <li>Power: 387 HP</li>
+          <li>Transmission: 8-speed automatic</li>
+          <li>Top Speed: 250 km/h</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    &copy; 2025 BMW Motors. All rights reserved.
+  </footer>
+
+</body>
+</html>
