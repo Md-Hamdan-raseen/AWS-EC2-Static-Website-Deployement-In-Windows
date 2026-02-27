@@ -98,10 +98,10 @@ Static Website (HTML)
 
 ## 📸 Project Screenshots
 
-![EC2 Running](screenshots/ec2-running.png)
-![Security Group](screenshots/security-group.png)
-![IIS Installed](screenshots/iis-installed.png)
-![Website Output](screenshots/website-output.png)
+![EC2 Running](Screenshots/ec2-running.png)
+![Security Group](Screenshots/security-group.png)
+![IIS Installed](Screenshots/iis-installed.png)
+![Website Output](Screenshots/website-output.png)
 
 ---
 
